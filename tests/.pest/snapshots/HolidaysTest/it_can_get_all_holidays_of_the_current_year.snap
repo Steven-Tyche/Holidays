@@ -4,8 +4,20 @@
         "date": "01-01-2024"
     },
     {
+        "name": "Paasmaandag",
+        "date": "03-31-2024"
+    },
+    {
         "name": "Dag van de Arbeid",
         "date": "05-01-2024"
+    },
+    {
+        "name": "OH Hemelvaart",
+        "date": "05-08-2024"
+    },
+    {
+        "name": "Pinkstermaandag",
+        "date": "05-19-2024"
     },
     {
         "name": "Nationale Feestdag",
@@ -26,17 +38,5 @@
     {
         "name": "Kerstmis",
         "date": "12-25-2024"
-    },
-    {
-        "name": "Paasmaandag",
-        "date": "03-31-2024"
-    },
-    {
-        "name": "OH Hemelvaart",
-        "date": "05-08-2024"
-    },
-    {
-        "name": "Pinkstermaandag",
-        "date": "05-19-2024"
     }
 ]
