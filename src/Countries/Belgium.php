@@ -49,7 +49,7 @@ class Belgium extends Country
 
         return [
             'Paasmaandag' => $easter->addDay(),
-            'OH Hemelvaart' => $easter->addDays(39),
+            'OLH Hemelvaart' => $easter->addDays(39),
             'Pinkstermaandag' => $easter->addDays(50),
         ];
     }
